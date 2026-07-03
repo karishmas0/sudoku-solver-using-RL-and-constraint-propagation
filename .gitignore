@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.claude/
+sudoku_ai/sudoku_hybrid/sudoku-3m.csv
+sudoku_ai/sudoku_hybrid/sudoku_models_hybrid/*.zip
+!sudoku_ai/sudoku_hybrid/sudoku_models_hybrid/sudoku_ai_hybrid_final.zip
+!sudoku_ai/sudoku_hybrid/sudoku_models_hybrid/sudoku_model_hybrid_7350000_steps.zip

@@ -1,0 +1,3 @@
+Loading test dataset (HYBRID)...
+✓ Success! 1800000 puzzles loaded for test.
+Evaluating 800000 test puzzles (resuming from index 470000) using checkpoint ./sudoku_models_hybrid/sudoku_model_hybrid_7350000_steps.zip

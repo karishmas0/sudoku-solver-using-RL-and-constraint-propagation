@@ -1,0 +1,7 @@
+{
+  "checkpoint": "./sudoku_models_hybrid/sudoku_model_hybrid_7350000_steps.zip",
+  "total": 800000,
+  "completed": 470000,
+  "solved": 470000,
+  "elapsed": 29169.21537232399
+}
